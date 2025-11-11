@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+    <type>fa</type>
+    <automaton>
+        <!-- State definitions -->
+        <state id="0" name="q0">
+            <x>80</x>
+            <y>190</y>
+            <initial/>
+        </state>
+        <state id="1" name="q2">
+            <x>250</x>
+            <y>150</y>
+        </state>
+        <state id="2" name="q8">
+            <x>320</x>
+            <y>190</y>
+        </state>
+        <state id="3" name="q10">
+            <x>370</x>
+            <y>150</y>
+        </state>
+        <state id="4" name="q11">
+            <x>480</x>
+            <y>180</y>
+        </state>
+        <state id="5" name="q4">
+            <x>200</x>
+            <y>250</y>
+        </state>
+        <state id="6" name="q12">
+            <x>330</x>
+            <y>250</y>
+        </state>
+        <state id="7" name="q13">
+            <x>430</x>
+            <y>290</y>
+        </state>
+        <state id="8" name="q9">
+            <x>490</x>
+            <y>250</y>
+        </state>
+        <state id="9" name="q3">
+            <x>560</x>
+            <y>280</y>
+            <final/>
+        </state>
+        <state id="10" name="q6">
+            <x>110</x>
+            <y>370</y>
+        </state>
+        <state id="11" name="q5">
+            <x>490</x>
+            <y>410</y>
+        </state>
+        <state id="12" name="q7">
+            <x>420</x>
+            <y>540</y>
+        </state>
+        <state id="13" name="q1">
+            <x>590</x>
+            <y>460</y>
+            <final/>
+        </state>
+        
+        <!-- Transitions -->
+        <transition>
+            <from>0</from>
+            <to>1</to>
+            <read>λ</read>
+        </transition>
+        <transition>
+            <from>1</from>
+            <to>2</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>2</from>
+            <to>3</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>3</from>
+            <to>4</to>
+            <read>0</read>
+        </transition>
+        <transition>
+            <from>3</from>
+            <to>6</to>
+            <read>λ</read>
+        </transition>
+        <transition>
+            <from>5</from>
+            <to>6</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>6</from>
+            <to>7</to>
+            <read>1</read>
+        </transition>
+        <transition>
+            <from>6</from>
+            <to>8</to>
+            <read>λ</read>
+        </transition>
+        <transition>
+            <from>7</from>
+            <to>8</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>8</from>
+            <to>9</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>4</from>
+            <to>8</to>
+            <read/>
+        </transition>
+        <transition>
+            <from>5</from>
+            <to>11</to>
+            <read>0</read>
+        </transition>
+        <transition>
+            <from>10</from>
+            <to>11</to>
+            <read>λ</read>
+        </transition>
+        <transition>
+            <from>5</from>
+            <to>12</to>
+            <read>1</read>
+        </transition>
+        <transition>
+            <from>12</from>
+            <to>13</to>
+            <read>λ</read>
+        </transition>
+    </automaton>
+</structure>
